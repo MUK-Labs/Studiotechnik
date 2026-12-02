@@ -1,0 +1,77 @@
+[
+  {
+    "file": "acoustic-guitar.svg",
+    "title": "Akustische Gitarre",
+    "alt": "Eine Gitarre von vorne. Mikrofon A zeigt aus zwanzig bis vierzig Zentimetern auf den zwölften Bund. Alternative B zeigt in Richtung Steg. Das Schallloch ist kein universeller Zielpunkt."
+  },
+  {
+    "file": "brass.svg",
+    "title": "Blechbläser",
+    "alt": "Trompete seitlich. A steht dreißig bis sechzig Zentimeter vor dem Becher, leicht außerhalb der Becherachse. B ist weiter entfernt. Ausrichtung und Abstand verändern Härte und Raumanteil."
+  },
+  {
+    "file": "cello.svg",
+    "title": "Violoncello",
+    "alt": "Violoncello von vorne. A aus dreißig bis sechzig Zentimetern auf Steg und Korpus ausrichten. B weiter weg. Nicht direkt in das f-Loch zielen."
+  },
+  {
+    "file": "clarinet.svg",
+    "title": "Klarinette",
+    "alt": "Klarinette von vorn. A zeigt aus dreißig bis sechzig Zentimetern auf den unteren Klappenbereich. B ist weiter entfernt. Nicht nur den Schallbecher aufnehmen."
+  },
+  {
+    "file": "double-bass.svg",
+    "title": "Kontrabass",
+    "alt": "Kontrabass von vorne. A aus dreißig bis sechzig Zentimetern auf Steg und Korpus ausrichten. B zum Griffbrett. Nicht direkt in das f-Loch zielen."
+  },
+  {
+    "file": "drums.svg",
+    "title": "Schlagzeug",
+    "alt": "Links das Schlagzeug in Draufsicht; Mikrofon A ist als Overhead oberhalb des Sets gedacht und auf die Mitte gerichtet. Rechts eine Snare in Seitenansicht mit Stützmikrofon B dreißig bis achtzig Millimeter über dem Rand, nach innen gerichtet. A und B können gemeinsam verwendet werden."
+  },
+  {
+    "file": "flute.svg",
+    "title": "Querflöte",
+    "alt": "Eine Querflöte vor einer spielenden Person. A steht dreißig bis sechzig Zentimeter oberhalb und seitlich des Anblaslochs, außerhalb des Luftstrahls. B ist weiter entfernt."
+  },
+  {
+    "file": "grand-piano.svg",
+    "title": "Flügel",
+    "alt": "Flügel mit geöffnetem Deckel in Draufsicht. A steht außerhalb an der offenen Seite, B näher über den Saiten. Die Alternativen unterscheiden Gesamtklang und stärkere Trennung; kein festes Zentimeterrezept."
+  },
+  {
+    "file": "guitar-amp.svg",
+    "title": "E-Gitarre am Verstärker",
+    "alt": "Ein Gitarrenverstärker in Frontansicht. Die Mikrofone stehen zwei bis zehn Zentimeter vor dem Lautsprechergitter; A vor der Mitte, B weiter zum Rand. Die gestrichelten Linien zeigen Zielpunkte, keine räumlichen Abstände."
+  },
+  {
+    "file": "saxophone.svg",
+    "title": "Saxofon",
+    "alt": "Saxofon von vorn. A zeigt aus dreißig bis sechzig Zentimetern zwischen Schallbecher und Klappen, B stärker zum Becher, aber außerhalb des direkten Luftstroms."
+  },
+  {
+    "file": "stereo-ab.svg",
+    "title": "AB · zwei getrennte Mikrofone",
+    "alt": "AB-Stereopaar aus zwei Kugelmikrofonen mit Abstand. Vierzig bis sechzig Zentimeter sind ein Startbeispiel und keine feste Norm. Schall trifft je nach Richtung mit unterschiedlichen Laufzeiten an den beiden Kapseln ein."
+  },
+  {
+    "file": "stereo-ortf.svg",
+    "title": "ORTF · Abstand plus Winkel",
+    "alt": "ORTF mit zwei Nieren, deren Kapseln siebzehn Zentimeter voneinander entfernt sind. Die nach vorne außen gerichteten Achsen schließen einhundertzehn Grad ein. Die Mikrofonkörper liegen jeweils hinter den Kapseln."
+  },
+  {
+    "file": "stereo-xy.svg",
+    "title": "XY · koinzidentes Stereopaar",
+    "alt": "XY-Stereopaar aus zwei Nieren. Die Kapseln sind möglichst am selben Ort, in der Realität übereinander, und ihre Achsen stehen hier im Winkel von neunzig Grad. Die Schallquelle liegt vor dem Paar."
+  },
+  {
+    "file": "violin.svg",
+    "title": "Violine / Viola",
+    "alt": "Eine schräg gehaltene Violine mit Bogen. Mikrofon A befindet sich einen halben bis einen Meter oberhalb der Instrumentendecke. B ist weiter entfernt, um Gesamtklang und Raum zu vergleichen."
+  },
+  {
+    "file": "vocals.svg",
+    "title": "Stimme & Gesang",
+    "alt": "Seitenansicht einer singenden Person. Position A zwanzig bis dreißig Zentimeter vor dem Mund mit Popschutz. Position B steht leicht seitlich außerhalb des direkten Atemstroms."
+  }
+]
