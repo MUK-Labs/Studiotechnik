@@ -1,4 +1,4 @@
-# Studiotechnik · Hörlabor
+# [Studiotechnik · Hörlabor](https://muk-labs.github.io/Studiotechnik/)
 
 Deutschsprachiges, statisches Lernlabor mit sieben Modulen:
 
