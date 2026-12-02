@@ -1,6 +1,6 @@
 # Mikrofonierung: Quellen und Bildnachweise
 
-Recherchiert am **2. Dezember 2026** für Modul 05 des Studiotechnik-Hörlabors.
+Recherchiert am **2. Dezember 2026** für Modul Mikrofonierung des Studiotechnik-Hörlabors.
 
 Die deutschen Texte sind eigenständige Zusammenfassungen. Die Skizzen wurden neu für diese Einheit erstellt, nicht aus Herstellerabbildungen kopiert. Die Distanzen im Atlas sind gerundete Unterrichtsversuche; ausdrücklich genannte Quellenwerte werden davon unterschieden. Nähe für eine Stütze und eine natürliche Soloperspektive werden getrennt behandelt. Hersteller-Produktwerbung wurde nicht übernommen.
 

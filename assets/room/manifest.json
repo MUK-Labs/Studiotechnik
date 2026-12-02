@@ -1,0 +1,42 @@
+[
+  {
+    "file": "room-survey.svg",
+    "title": "Raumrundgang vor der Aufnahme",
+    "alt": "Ein Raum mit Fenster, Lüfter und Sofa. Drei nacheinander zu prüfende Positionen einer Quelle mit Mikrofon sind markiert. Erst Raumton aufnehmen und durch den Raum hören, dann Quelle und Mikrofon gezielt versetzen."
+  },
+  {
+    "file": "noise-vs-acoustics.svg",
+    "title": "Zwei Aufgaben, zwei verschiedene Lösungen",
+    "alt": "Links dringt Außenschall durch die Raumbegrenzung ein: eine Aufgabe der Schalldämmung. Rechts werden Reflexionen innerhalb des Raums durch einen Absorber beeinflusst: eine Aufgabe der Raumakustik."
+  },
+  {
+    "file": "flutter.svg",
+    "title": "Flatterecho · ein hörbares Hin und Her",
+    "alt": "In Draufsicht läuft ein Schallweg wiederholt zwischen zwei harten parallelen Wänden hin und her. Eine breite absorbierende Fläche an einem beteiligten Reflexionsbereich schwächt diesen Weg ab. Danach wird erneut gehört; andere Flächen können weiterhin Echos erzeugen."
+  },
+  {
+    "file": "early-reflections.svg",
+    "title": "Frühe Reflexionen färben den Klang",
+    "alt": "Eine Quelle und ein Mikrofon stehen gleich weit vor einer harten Wand. Der direkte Schallweg verbindet beide horizontal. Ein zweiter Weg führt symmetrisch über die Wandmitte und ist länger. Dieser reflektierte Anteil trifft später ein und kann zusammen mit dem Direktschall den Klang färben."
+  },
+  {
+    "file": "axial-mode.svg",
+    "title": "Raummode · der Ort macht einen Unterschied",
+    "alt": "Die erste axiale Längsmode ist als Betrag ihrer Druckamplitude gezeichnet: maximal an beiden starren Wänden, null in der Mitte. Dies ist ein räumliches Amplitudenbild, keine wandernde Welle. Andere Moden können an denselben Orten anders verteilt sein."
+  },
+  {
+    "file": "absorber-depth.svg",
+    "title": "Absorption · Dicke ist nicht nur Optik",
+    "alt": "Links hängt ein dünnes Textil vor einer Wand. Rechts ist ein deutlich tieferer poröser Absorber mit Luftspalt vor der Wand gezeichnet. Die Luft ist von der Materialtiefe getrennt beschriftet. Daraus wird keine feste untere Grenzfrequenz abgeleitet."
+  },
+  {
+    "file": "recording-zone.svg",
+    "title": "Eine bewegliche Aufnahmezone schaffen",
+    "alt": "Eine singende Person schaut in Draufsicht nach rechts zu einem Nierenmikrofon, dessen aktive Seite auf den Mund zeigt. Ein beweglicher Absorber steht hinter der Person, ein weiterer seitlich. Die Anordnung bleibt offen; sie ist ein zu prüfender Versuch und keine universelle Raumlösung."
+  },
+  {
+    "file": "compare-takes.svg",
+    "title": "Vorher / nachher · fair vergleichen",
+    "alt": "Zwei gleich aufgebaute Aufnahmen A und B mit identischer Quell- und Mikrofonposition. In B wird nur ein Absorber ergänzt. Für den Klangvergleich wird die Wiedergabelautstärke angeglichen; für den Störgeräuschvergleich bleiben Aufnahme-Gain und Vergleichsverstärkung gleich."
+  }
+]
